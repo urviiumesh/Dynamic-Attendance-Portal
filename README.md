@@ -65,6 +65,23 @@ It supports three roles: **Student**, **Teacher**, and **Organizer**.
 
 ---
 
+## Running with Docker & Docker Compose
+
+If you want to containerise and run both the MySQL database and application together using Docker:
+
+1. **Start containers:**
+   ```sh
+   docker compose up --build
+   ```
+   *Note: `schema.sql` automatically populates the MySQL database container (`attendance_db`) on first launch.*
+
+2. **Display settings for Java Swing GUI:**
+   - **Linux / X11:** Run `xhost +local:docker` before launching the container.
+   - **Windows:** Ensure an X Server (such as VcXsrv or Xming) is running with access control disabled.
+
+---
+
+
 ## Notes
 
 - **bin/** and all compiled files are excluded from version control via `.gitignore`.
